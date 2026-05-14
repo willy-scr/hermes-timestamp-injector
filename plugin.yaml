@@ -1,0 +1,10 @@
+name: timestamp-injector
+version: "1.0.0"
+description: "Injects current timestamp into every user message via pre_gateway_dispatch rewrite. Agent knows current time without tool call. Toggle via HERMES_GATEWAY_TIMESTAMPS=1 env or gateway_timestamps: true|false in config.yaml."
+author: willy-scr
+kind: backend
+provides_tools: []
+hooks:
+  - pre_gateway_dispatch
+config_keys:
+  - gateway_timestamps
